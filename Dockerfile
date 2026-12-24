@@ -1,4 +1,4 @@
-FROM node:16
+FROM node:22
 LABEL maintainer knottsascha@gmail.com
 
 # install apt dependencies
